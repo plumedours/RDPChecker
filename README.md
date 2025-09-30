@@ -41,6 +41,12 @@
 
 ---
 
+### 💖 Me soutenir
+Appréciez-vous mon travail ? Vous pouvez m’encourager en [m’offrant un café sur Ko-fi](https://ko-fi.com/borymaxime).
+Merci beaucoup pour votre soutien ! ☕✨
+
+---
+
 ## 🇬🇧 Presentation (English)
 
 ### 📌 Description
@@ -83,5 +89,11 @@
 ## 📢 Développement / Development
 Développé par **Maxime Bory**.  
 GitHub: [https://github.com/plumedours](https://github.com/plumedours)  
+
+---
+
+### 💖 Support me
+Enjoying my work? You can support me by [buying me a coffee on Ko-fi](https://ko-fi.com/borymaxime).
+Thank you so much for your support! ☕✨
 
 ---
