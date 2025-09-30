@@ -41,6 +41,12 @@
 
 ---
 
+## 📢 Auteur
+Développé par **Maxime Bory**.  
+GitHub : [https://github.com/plumedours](https://github.com/plumedours)  
+
+---
+
 ### 💖 Me soutenir
 Appréciez-vous mon travail ? Vous pouvez m’encourager en [m’offrant un café sur Ko-fi](https://ko-fi.com/borymaxime).
 Merci beaucoup pour votre soutien ! ☕✨
@@ -86,8 +92,8 @@ Merci beaucoup pour votre soutien ! ☕✨
 
 ---
 
-## 📢 Développement / Development
-Développé par **Maxime Bory**.  
+## 📢 Author
+Developed by **Maxime Bory**.  
 GitHub: [https://github.com/plumedours](https://github.com/plumedours)  
 
 ---
